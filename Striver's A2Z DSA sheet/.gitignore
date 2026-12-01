@@ -1,0 +1,10 @@
+# Compiled binaries (any directory)
+a.out
+*.out
+*.exe
+*.o
+*.obj
+
+# Python
+__pycache__/
+*.pyc
